@@ -14,10 +14,12 @@ The system simulates how an AI copilot could support safety and compliance teams
 ## Problem
 
 Autonomous vehicle companies must report safety incidents to regulators such as:
+
 	•	NHTSA Standing General Order (SGO)
 	•	California DMV Autonomous Vehicle Reporting
 
 However, incident information often comes from multiple inconsistent sources, including:
+
 	•	vehicle telemetry logs
 	•	police reports
 	•	driver narratives
@@ -26,6 +28,7 @@ However, incident information often comes from multiple inconsistent sources, in
 These sources may contain conflicting information, making manual reconciliation slow and error-prone.
 
 Safety teams must determine:
+
 	•	whether reporting is required
 	•	whether the incident presents elevated risk
 	•	which evidence source should be trusted
@@ -42,6 +45,7 @@ The AI Safety Reporting Copilot prototype performs four key functions:
 Uses an LLM to convert unstructured incident descriptions into a standardized structured schema.
 
 Example extracted fields:
+
 	•	collision_type
 	•	vehicle_mode
 	•	system_alert
@@ -52,6 +56,7 @@ Example extracted fields:
 2️⃣ Multi-source evidence reconciliation
 
 The system compares multiple incident sources such as:
+
 	•	police report
 	•	vehicle log
 
@@ -63,11 +68,13 @@ and identifies potential evidence conflicts.
 A rule engine evaluates incident conditions and determines whether escalation is required.
 
 Example triggers:
+
 	•	system_alert_triggered
 	•	conflicting_evidence_detected
 	•	high_risk_rule_triggered
 
 The system classifies incidents into risk levels:
+
 	•	Low
 	•	Medium
 	•	High
@@ -76,6 +83,7 @@ The system classifies incidents into risk levels:
 4️⃣ Explainable forensic analysis dashboard
 
 The interface presents:
+
 	•	structured incident fields
 	•	evidence source attribution
 	•	conflict detection
@@ -88,12 +96,17 @@ This allows safety teams to quickly understand why an incident was escalated.
 ## Demo Features
 
 ✔ Multi-source incident ingestion
+
 ✔ LLM-based structured extraction
+
 ✔ Evidence conflict detection
+
 ✔ Rule-based risk escalation
+
 ✔ Explainable forensic dashboard
 
 Example dashboard components:
+
 	•	Risk level classification
 	•	Escalation reasons
 	•	Forensic field analysis
@@ -117,6 +130,7 @@ requirements.txt
 README.md
 
 Key modules:
+
 	•	normalization.py – LLM-based structured extraction
 	•	alignment.py – multi-source evidence reconciliation
 	•	rule_engine.py – policy-based risk classification
@@ -141,6 +155,7 @@ Vehicle log:
 System alert triggered 2 seconds before impact.
 
 The system will:
+
 	1.	Normalize the information into structured fields
 	2.	Detect potential evidence inconsistencies
 	3.	Evaluate safety rules
@@ -150,6 +165,7 @@ The system will:
 ## Future Development (Roadmap)
 
 Planned extensions include:
+
 	•	Incident database integration
 	•	Safety metrics dashboard
 	•	automated regulatory report drafting
@@ -165,6 +181,5 @@ The goal is to demonstrate AI-assisted compliance intelligence, rather than full
 ## Author
 
 Louise Wang
-MS Business Analytics – USC Marshall School of Business
-
+MS Business Analytics – USC Marshall School of Business/
 Background in autonomous vehicle product planning and data systems.
